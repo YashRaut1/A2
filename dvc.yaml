@@ -1,0 +1,15 @@
+stages:
+  train_lr:
+    cmd: python src/train_lr.py
+    deps:
+    - data/iris.csv
+    - src/train_lr.py
+    outs:
+    - models/lr_model.pkl
+  train_rf:
+    cmd: python src/train_rf.py
+    deps:
+    - data/iris.csv
+    - src/train_rf.py
+    outs:
+    - models/rf_model.pkl
